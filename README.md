@@ -48,5 +48,3 @@ Most of this lives in private repositories at needl.ai. The public repos here ar
 - [One API Catalog, Many Audiences](https://medium.com/@sushanthk07dev/one-api-catalog-many-audiences-453207c72047)
 
 ---
-
-<sub>[sushanthk07.netlify.app](https://sushanthk07.netlify.app) · Next.js App Router · SSG, ISR & SSR on Netlify · Bun · [source](https://github.com/SushanthK07/SushanthK07.github.io)</sub>
