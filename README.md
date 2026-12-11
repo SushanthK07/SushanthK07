@@ -23,7 +23,7 @@ Nearly 6 years at needl.ai shipping customer-facing AI products: React and Next.
 | Project | What it is |
 |---|---|
 | [Deal approval workflow platform](https://sushanthk07.netlify.app/work/deal-approval-workflows/) | No code to fit any firm's approval process: model it on a canvas, or describe it in plain English and watch the assistant build it live. Built end to end, from the canvas and a BPMN/DMN compiler to the Flowable engine, the API and Postgres. |
-| [Product hardening for AI report generation](https://sushanthk07.netlify.app/work/ai-report-product-hardening/) | 1 in 8 AI reports failed. Designed around the **3 Rs: Robustness, Resilience and Recoverability**, on a Temporal-orchestrated flow where every failure has an owner, a status and a way back. |
+| [Product hardening for AI report generation](https://sushanthk07.netlify.app/work/ai-report-product-hardening/) | AI report failures cut from 1 in 8 to 1 in 200. Designed around the **3 Rs: Robustness, Resilience and Recoverability**, on a Temporal-orchestrated flow where every failure has an owner, a status and a way back. |
 | [AskNeedl's remote MCP server](https://sushanthk07.netlify.app/work/remote-mcp-server/) | Lets Claude and ChatGPT users query Needl. Taken through Anthropic's review into the Claude connectors directory. |
 | [AI engineering enablement](https://sushanthk07.netlify.app/work/ai-engineering-enablement/) | The Claude Code skills and conventions my team builds with; helped product managers ship in the codebase. |
 | [Halving AskNeedl's mobile LCP](https://sushanthk07.netlify.app/work/askneedl-core-web-vitals/) | Found the landing page downloaded every route before painting the chat box; moved preloading to after first render. |
